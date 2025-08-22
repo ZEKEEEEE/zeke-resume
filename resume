@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zeke Waite PMP — Project & Operations Manager Resume</title>
+  <style>
+    :root{
+      --accent: #0b6e99;
+      --text: #131517;
+      --muted: #5a6672;
+      --rule: #e7eaee;
+      --chip-bg: #eef6fa;
+    }
+
+    body{
+      margin:0; background:#f5f7fa; color:var(--text);
+      font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial;
+      box-shadow: 0 6px 24px rgba(20, 41, 61, .15);
+      display: grid; grid-template-rows: auto 1fr; 
+    }
+
+    header{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 28px 36px 18px 36px; border-bottom: 1px solid var(--rule);
+    }
+
+    .page{ width: 8.5in; min-height: 11in; margin: 24px auto; background:#fff; }
+    .header-text{ flex:1; }
+    h1{ margin:0 0 2px 0; font-weight: 800; letter-spacing: .2px; font-size: 30px; }
+    .role{ color:var(--accent); font-weight: 700; margin: 0 0 10px 0; }
+    .contact{ display:flex; flex-wrap:wrap; gap:12px; color:var(--muted); font-size:13px; }
+    .contact a{ color:inherit; text-decoration:none; border-bottom:1px dotted #cdd6de; }
+
+    .profile-pic{
+      width: 110px; height: 110px; border-radius: 50%;
+      object-fit: cover; margin-left: 24px; border:3px solid var(--accent);
+    }
+
+    .content{ display:grid; grid-template-columns: 1.85fr 1.05fr; gap: 28px; padding: 22px 36px 36px 36px; }
+
+    .section-title{ font-size: 12px; font-weight: 800; letter-spacing: .12em; color: var(--muted);
+      text-transform: uppercase; margin: 0 0 8px 0; }
+    .rule{ height:1px; background:var(--rule); margin: 10px 0 16px; }
+
+    .summary{ font-size: 14px; color:#253038; }
+
+    .skills-highlight{ display:flex; flex-wrap:wrap; gap:8px; margin: 6px 0 14px; }
+    .skills-highlight .pill{ border:1px solid #dfe7ee; padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; background:#f8fbfe; }
+
+    .chips{ display:flex; flex-wrap: wrap; gap:8px; }
+    .chip{ display:inline-block; border:1px solid #d9e6ee; background:var(--chip-bg); color:#0a2a3b;
+      padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+
+    .job{ margin-bottom: 16px; }
+    .job h3{ margin:0; font-size: 15px; }
+    .job h3 .company{ font-weight: 800; }
+    .job h3 .title{ font-weight: 700; color:var(--accent); }
+    .job .meta{ color:var(--muted); font-size: 12.5px; margin: 2px 0 6px; }
+    .job ul{ margin: 6px 0 0 16px; padding:0; }
+    .job li{ margin: 3px 0; }
+
+    ul{ list-style: disc; }
+
+    .block + .block{ margin-top: 18px; }
+
+    .toolbar{ display:flex; justify-content:flex-end; gap:8px; padding: 8px 36px 0; }
+    .btn{ padding:8px 12px; border-radius:10px; border:1px solid var(--rule); background:#fff; font-weight:700; cursor:pointer; }
+    .btn.primary{ background: var(--accent); color:#fff; border-color: transparent; }
+
+    @media print{
+      body{ background:#fff; }
+      .page{ width:auto; min-height:auto; margin:0; box-shadow:none; }
+      .toolbar{ display:none; }
+      a{ color:#000 !important; text-decoration:none; border-bottom:none; }
+      :root{ --chip-bg: #fff; }
+      .chip{ border-color:#b6bfc8; color:#000; }
+      h1{ font-size: 26px; }
+      .profile-pic{ width:90px; height:90px; }
+    }
+
+    @media (max-width: 980px){ .content{ grid-template-columns: 1fr; } }
+    @page{ size: Letter; margin: 0.6in; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="header-text">
+        <h1>Zeke Waite PMP</h1>
+        <div class="role">Project & Operations Manager</div>
+        <div class="contact">
+          <span>Tulsa, OK</span>
+          <span>•</span>
+          <a href="mailto:Zekewaite@gmail.com">Zekewaite@gmail.com</a>
+          <span>•</span>
+          <a href="tel:+1-918-402-4007">(918) 402-4007</a>
+          <span>•</span>
+          <a href="https://www.linkedin.com/in/ezekiel-waite" target="_blank" rel="noopener">linkedin.com/in/ezekiel-waite</a>
+        </div>
+      </div>
+      <img src="C:Users/zekew/Pictures/Zeke_Headshot.jpg" alt="C:Users/zekew/pictures/Zeke_Headshot.jpg" class="profile-pic" />
+    </header>
+
+    <div class="toolbar">
+      <button class="btn" onclick="document.documentElement.style.setProperty('--accent', prompt('Accent hex (e.g. #0b6e99):', getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()) || getComputedStyle(document.documentElement).getPropertyValue('--accent').trim())">Change Accent</button>
+      <button class="btn primary" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <div class="content">
+      <!-- MAIN COLUMN -->
+      <main>
+        <section>
+          <div class="section-title">Professional Summary</div>
+          <div class="summary">
+            Dynamic and results-driven <strong>Project & Operations Manager</strong> with extensive experience in <strong>project management, operations management, and servant leadership</strong>. Adept at managing client relationships, analyzing performance data, and delivering tailored solutions. Proven ability to oversee complex projects from initiation to closure, leveraging excellent organizational and communication skills.
+          </div>
+        </section>
+        <div class="rule"></div>
+
+        <div class="skills-highlight">
+          <span class="pill">Scope</span>
+          <span class="pill">Schedule</span>
+          <span class="pill">Budget</span>
+          <span class="pill">Risk</span>
+          <span class="pill">Quality</span>
+          <span class="pill">Stakeholders</span>
+          <span class="pill">Procurement</span>
+          <span class="pill">Change Control</span>
+        </div>
+
+        <section>
+          <div class="section-title">Professional Experience</div>
+
+          <div class="job">
+            <h3><span class="company">A+ Roofing Solutions</span> • <span class="title">Project Manager</span></h3>
+            <div class="meta">Tulsa, OK | 2023 – Present</div>
+            <ul>
+              <li>Manage multiple roofing projects concurrently, ensuring on-time delivery, adherence to budget, and compliance with safety and quality standards.</li>
+              <li>Serve as the primary point of contact for clients, providing regular updates, addressing concerns, and maintaining high levels of customer satisfaction.</li>
+              <li>Coordinate with contractors, crews, and suppliers to streamline operations, mitigate risks, and resolve logistical challenges effectively.</li>
+              <li>Implement process improvements that optimize workflows, shorten project timelines, and reduce costs.</li>
+              <li>Prepare and present detailed project reports to senior management, highlighting performance metrics, milestones, and outcomes.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3><span class="company">Blankenship Company</span> • <span class="title">Project Manager (Secondary Role)</span></h3>
+            <div class="meta">Tulsa, OK | 2018 – Present</div>
+            <ul>
+              <li>Oversaw renovation projects for the company’s salon, barbershop, and photo studio, ensuring alignment with organizational goals, budgets, and timelines.</li>
+              <li>Defined scope, developed schedules, and coordinated resources across multiple stakeholders to deliver successful outcomes.</li>
+              <li>Managed vendor relationships, negotiated contracts, and ensured compliance with quality and safety standards.</li>
+              <li>Applied project management methodologies (initiating, planning, executing, monitoring, and closing) consistent with PMI principles.</li>
+              <li>Delivered projects within scope, schedule, and budget while maintaining minimal business disruption.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3><span class="company">Site Solar</span> • <span class="title">Operations Manager / Project Manager</span></h3>
+            <div class="meta">Tulsa, OK | 2018 – 2022</div>
+            <ul>
+              <li>Directed daily operations for a fleet of solar light trailers rented to commercial job sites, ensuring reliability and customer satisfaction.</li>
+              <li>Managed renovation projects to update and improve trailers, overseeing scope, scheduling, budgeting, and vendor coordination.</li>
+              <li>Worked closely with technicians and suppliers to complete upgrades efficiently and reduce equipment downtime.</li>
+              <li>Introduced process improvements that extended trailer life and lowered maintenance costs.</li>
+              <li>Reported on project progress and performance, keeping leadership informed of milestones and outcomes.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3><span class="company">Okie Wildlife Control</span> • <span class="title">Business Owner / NWCO</span></h3>
+            <div class="meta">Tulsa, OK | 2014 – 2018</div>
+            <ul>
+              <li>Oversaw comprehensive business operations, encompassing client acquisition, billing, and marketing.</li>
+              <li>Performed meticulous property inspections to generate precise repair and exclusion estimates.</li>
+              <li>Cultivated client confidence and allegiance through exceptional customer service and customized wildlife interventions.</li>
+              <li>Expanded the customer base to approximately 300 local clients via effective marketing and social media initiatives.</li>
+              <li>Developed and implemented project plans for intricate wildlife exclusion scenarios, ensuring prompt resolution.</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <section class="block">
+          <div class="section-title">Core Competencies</div>
+          <div class="chips">
+            <span class="chip">Project Planning & Coordination</span>
+            <span class="chip">Client Relationship Management</span>
+            <span class="chip">Data Analysis & Reporting</span>
+            <span class="chip">Fleet Management & Telematics</span>
+            <span class="chip">Process Improvement</span>
+            <span class="chip">Leadership & Team Training</span>
+            <span class="chip">Financial Management & QuickBooks</span>
+            <span class="chip">Microsoft Office</span>
+            <span class="chip">Google Suite</span>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="section-title">Education & Certifications</div>
+          <ul>
+            <li><strong>Project Management Professional Certificate</strong> — Project Management Institute 2025</li>
+            <li><strong>PMP Exam Prep Course</strong> — TIA Institute 2025</li>
+            <li><strong>HAAG Certified Inspector</strong> — HAAG 2025</li>
+            <li><strong>Google AI Essentials Certificate</strong> — Coursera 2024</li>
+            <li><strong>Broken Arrow High School</strong> — Graduate 2012</li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <div class="section-title">Tools</div>
+          <div class="chips">
+            <span class="chip">MS Project</span>
+            <span class="chip">Excel</span>
+            <span class="chip">Google Sheets</span>
+            <span class="chip">QuickBooks</span>
+            <span class="chip">Drive/Docs</span>
+            <span class="chip">Slack</span>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="section-title">Keywords (ATS)</div>
+          <div class="chips">
+            <span class="chip">Scope</span>
+            <span class="chip">Schedule</span>
+            <span class="chip">Budget</span>
+            <span class="chip">Risk</span>
+            <span class="chip">Quality</span>
+            <span class="chip">Stakeholders</span>
+            <span class="chip">Procurement</span>
+            <span class="chip">Change Control</span>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
